@@ -1,0 +1,8 @@
+.env
+*.key
+*.pem
+*.tfstate
+*.tfstate.*
+.terraform/
+__pycache__/
+.DS_Store
